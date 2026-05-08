@@ -1,0 +1,50 @@
+body{
+    background:linear-gradient(
+        135deg,
+        #0d6efd,
+        #6610f2
+    );
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:400px;
+}
+
+.login-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.login-header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.login-body{
+    background:white;
+    padding:30px;
+}
+
+.form-control{
+    height:45px;
+    border-radius:10px;
+}
+
+.btn-login{
+    height:45px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.login-footer{
+    text-align:center;
+    margin-top:15px;
+}

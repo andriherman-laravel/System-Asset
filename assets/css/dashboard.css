@@ -1,0 +1,73 @@
+.sidebar{
+    width:250px;
+    min-height:100vh;
+    background:#212529;
+    position:fixed;
+    left:0;
+    top:0;
+    padding-top:20px;
+}
+
+.sidebar h3{
+    color:white;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:15px 20px;
+    transition:0.3s;
+}
+
+.sidebar a:hover{
+    background:#343a40;
+    padding-left:25px;
+}
+
+.main-content{
+    margin-left:250px;
+    padding:20px;
+}
+
+.dashboard-card{
+    border-radius:15px;
+    color:white;
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.bg-blue{
+    background:#0d6efd;
+}
+
+.bg-green{
+    background:#198754;
+}
+
+.bg-orange{
+    background:#fd7e14;
+}
+
+.bg-red{
+    background:#dc3545;
+}
+
+.dashboard-card h2{
+    font-size:40px;
+    margin-top:10px;
+}
+
+.navbar-custom{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.table-container{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+}
